@@ -1,0 +1,4 @@
+Governments lack a real-time intelligence system to detect early signs of healthcare policy failure before citizens suffer.
+
+
+After launching a free medicine policy, complaints increase in District A about stock shortages. CivicOS detects this early and recommends corrective action

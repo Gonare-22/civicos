@@ -1,0 +1,7 @@
+Azure OpenAI → reasoning, explanation, recommendations
+
+Azure ML → numerical risk prediction
+
+Power BI → decision visualization
+
+Azure Maps → geographic insight

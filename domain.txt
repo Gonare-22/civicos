@@ -1,0 +1,4 @@
+Domain: Healthcare
+Policy Example: Free medicines in public hospitals
+Stakeholder: Government health department
+User: Policy decision-makers

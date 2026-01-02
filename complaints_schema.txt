@@ -1,0 +1,7 @@
+{
+  "complaint_id": "string",
+  "text": "string",
+  "sentiment": "number (-1 to 1)",
+  "location": "string",
+  "date": "YYYY-MM-DD"
+}
